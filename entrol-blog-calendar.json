@@ -269,7 +269,7 @@
           "target_keyword": "pet product industry 2026 review",
           "pillar": "Seasonal & Trends",
           "money_page_link": "oem-pet-products-manufacturer",
-          "status": "pending",
+          "status": "completed",
           "outline": [
             "Market size and growth numbers for 2026",
             "Top 5 trends that defined the year",
@@ -279,7 +279,8 @@
             "Amazon category performance for pet products",
             "Key takeaways for 2027 planning",
             "Predictions for the year ahead"
-          ]
+          ],
+          "completed_date": "2026-12-15"
         },
         {
           "id": "BLOG-026",
